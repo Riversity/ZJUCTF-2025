@@ -1,0 +1,3 @@
+[submodule "crypto/python-random-playground"]
+	path = crypto/python-random-playground
+	url = git@github.com:StackeredSAS/python-random-playground.git

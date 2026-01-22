@@ -1,0 +1,7 @@
+Find out solely the first word starting with 'Wa'. End your output with "The result is (answer)"
+
+Calculate the multiplication of two 4-digit numbers carefully, one digit by one digit. End your output with "The result is (answer with no delimiter)"
+
+Find out solely the second-to-last word starting with 'Wa'. First list all the words starting with "Wa" numbered, then pick out second-to-last by calculating its number. Check before ending! End your output with "The result is (answer without Markdown)"
+
+Input is a paragraph of text. First add one space between every two letters of this paragraph. Then count how many times "R" or "r" appears in total base on the spaced paragraph. Your job is ONLY to count how many times the letter "r" appears AND how many times the letter "R" appears. Do NOT guess. Do NOT assume. Literally scan character by character. Do not count word by word; compare letter by letter. Output the process of comparing letter by letter, one new line per letter with ordinal to record progress! Mark how many-th 'r' is the letter currently in process in this line. For example, two lines may look like: 146. r (r : 12) 147. e (not r or R). Do not be lazy! End your output with exactly "The result is (count)", (count) replaced with pure number

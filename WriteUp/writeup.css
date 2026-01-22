@@ -1,0 +1,28 @@
+body {
+  font-family: "Sarasa Gothic SC";
+}
+
+code {
+  font-family: "Cascadia Code", "Sarasa Term SC";
+  font-variant-ligatures: normal;
+  color: rgb(0, 108, 108);
+}
+
+pre {
+	background-color: rgba(127, 127, 127, 0.1);
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
